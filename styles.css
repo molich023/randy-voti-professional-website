@@ -13,3 +13,42 @@
 @media(max-width:700px){.container{width:min(100% - 36px,var(--max))}.site-header{height:68px}.menu-toggle{display:block}.site-header nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:18px 24px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.site-header nav.open{display:flex}.site-header nav a{padding:12px 4px}.nav-cta{text-align:center;margin-top:8px}.hero{padding:70px 0 25px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:45px}.hero-lead{font-size:14px}.hero-panel{min-height:320px;margin-top:12px}.orbit{height:260px}.ring-two{width:255px;height:255px}.ring-one{width:205px;height:205px}.hero-bottom{margin-top:42px}.hero-bottom span{font-size:8px}.trust-inner{gap:12px 20px}.trust-inner b{font-size:8px}.section{padding:70px 0}.section-heading{display:block;margin-bottom:30px}.section-intro{margin-top:20px}.service-grid{grid-template-columns:1fr 1fr;gap:11px}.service-card{padding:20px 17px;min-height:260px}.service-card h3{font-size:15px}.service-card p{font-size:11px}.about-grid,.community-grid,.contact-grid{grid-template-columns:1fr;gap:32px}.about-aside{padding:0}.quote-mark{margin-top:5px}.aside-quote{max-width:440px}.about-copy h2{font-size:32px}.credential-grid,.credential-links{grid-template-columns:1fr}.community-section h2{font-size:38px}.contact-copy h2{font-size:43px}.footer-main{align-items:flex-start;flex-direction:column;gap:12px}.footer-main>p{margin:0}.footer-links{gap:14px}.footer-bottom{gap:10px;flex-direction:column}}
 @media(max-width:420px){.service-grid{grid-template-columns:1fr}.service-card{min-height:0}.hero-actions{flex-wrap:wrap}.hero-actions .button{flex:1}.milestones div{grid-template-columns:105px 1fr;gap:10px}.contact-form{padding:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Expanded service catalogue, review form and RV technology artwork */
+.brand-mark{background-image:linear-gradient(145deg,rgba(8,20,37,.55),rgba(8,20,37,.88)),url('assets/rv-futuristic-tech.png');background-size:cover;background-position:center;border:1px solid #62d5d080;box-shadow:0 0 18px #2cbdc533}
+.orbit-core{background-image:linear-gradient(145deg,rgba(15,35,57,.48),rgba(10,27,45,.88)),url('assets/rv-futuristic-tech.png');background-size:cover;background-position:center}
+.service-grid-featured{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.service-card-featured{min-height:0;padding:30px}
+.service-kicker{display:block;margin-top:16px;color:#178f90;font-size:9px;font-weight:800;letter-spacing:1.5px}
+.service-card-featured h3{margin:8px 0 10px;font-size:21px}
+.service-card-featured h4{font:700 12px Manrope,sans-serif;color:var(--navy);margin:20px 0 8px}
+.service-list{padding-left:18px;margin:0 0 20px;color:#627186;font-size:12px;line-height:1.85}
+.service-list li{padding-left:2px;margin:2px 0}
+.training-note{font-size:11px!important;color:#52677c!important;background:#f0f8f8;padding:11px 13px;border-left:3px solid #239f9c;border-radius:3px}
+.service-cta{display:inline-flex;margin-top:8px;padding:10px 13px;background:#e8f7f6;border-radius:5px;color:#137f80!important;font-size:11px!important;font-weight:800}
+.service-cta:hover{background:#d6f0ee}
+.reviews-section{background:#f4f7fa}
+.reviews-grid{display:grid;grid-template-columns:1fr .9fr;gap:85px;align-items:start}
+.reviews-section h2{font:800 43px/1.12 Manrope;letter-spacing:-2px;color:var(--navy);margin:0 0 20px}
+.reviews-section h2 span{color:#1b9c9b}
+.reviews-section .section-intro{max-width:520px;line-height:1.9}
+.review-status{display:flex;flex-direction:column;gap:4px;margin-top:28px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:8px;max-width:390px}
+.review-status strong{color:#d99b25;letter-spacing:4px;font-size:18px}
+.review-status span{font-size:11px;color:#68778a}
+.review-form{background:#fff;padding:30px;border:1px solid var(--line);border-radius:9px;box-shadow:0 15px 40px #10253c09}
+.review-form h3{font:700 21px Manrope;color:var(--navy);margin:0}
+.review-form>label{display:block;font-size:10px;font-weight:700;color:#536176;margin:14px 0 6px}
+.review-form input[type=text],.review-form select,.review-form textarea{width:100%;border:1px solid #dce3eb;border-radius:5px;padding:12px 13px;font:12px 'DM Sans',sans-serif;color:var(--ink);background:#fff;outline:none}
+.rating-field{border:0;padding:0;margin:17px 0 8px}
+.rating-field legend{font-size:10px;font-weight:700;color:#536176;margin-bottom:8px}
+.rating-options{display:flex;gap:10px;flex-direction:row-reverse;justify-content:flex-end}
+.rating-options label{display:flex;align-items:center;gap:3px;cursor:pointer;padding:7px 10px;border:1px solid #e4e9f0;border-radius:5px}
+.rating-options input{position:absolute;opacity:0;pointer-events:none}
+.rating-options span{color:#d99b25;font-size:20px;line-height:1}
+.rating-options small{font-size:9px;color:#738196}
+.rating-options label:has(input:checked){background:#fff8e9;border-color:#e4b85c}
+.rating-options label:focus-within{outline:2px solid #239f9c;outline-offset:2px}
+.consent-line{display:flex!important;align-items:flex-start;gap:8px;font-weight:500!important;line-height:1.6}
+.consent-line input{margin-top:3px}
+@media(max-width:900px){.reviews-grid{gap:45px}}
+@media(max-width:700px){.service-grid-featured{grid-template-columns:1fr}.service-card-featured{padding:23px 20px}.reviews-grid{grid-template-columns:1fr;gap:30px}.reviews-section h2{font-size:36px}.review-form{padding:23px}.site-header nav{max-height:calc(100vh - 68px);overflow-y:auto}}

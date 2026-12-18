@@ -1,50 +1,44 @@
 # Randy Mulinge Voti — Professional Website
 
-A responsive, static professional marketing website for GitHub and Cloudflare Pages.
+A responsive professional profile and service website positioning Randy Mulinge Voti around practical ICT expertise, computer training, responsible AI, cybersecurity education, consultancy, digital transformation, software development and IT support.
 
 ## Included
-- Professional landing page and service descriptions
-- ICT training, AI/cloud, cybersecurity, web/app development, systems support, career guidance
-- Google Cloud Skills profile link
-- OWASP Nairobi Security Insights WhatsApp channel
-- CV-by-request contact links (the CV is not included in this public site)
-- Contact/comments form that prepares an email in the visitor's email application
-- Basic SEO metadata, Person structured data, sitemap, robots.txt, social preview and security headers
+- Four clear service areas: Computer & ICT Training; Consultancy & Advisory; Software & App Development; Computer & IT Support.
+- Training topics covering computer packages, Windows, Linux, Microsoft Office, Python, Java, HTML/CSS/JavaScript, accounting packages, AI, cybersecurity, networking and cloud fundamentals.
+- Individual and organisational consultancy, including ICT career guidance, cybersecurity, AI adoption and digital transformation.
+- Contact calls-to-action in every service area.
+- Review and star-rating submission form. Reviews are emailed for moderation and are not published automatically; no fabricated testimonials or ratings are shown.
+- Futuristic technology artwork used in the RV brand mark and hero visual.
+- Search metadata, canonical URL, structured Person/OfferCatalog data, robots.txt and sitemap.xml.
+- CV remains private and available by request.
 
-## Before publishing — important
-1. Search for `YOUR-DOMAIN.example` in `index.html`, `robots.txt`, and `sitemap.xml`. Replace it with your actual domain. If you do not have a custom domain yet, you can initially remove the canonical and sitemap URLs or update them after Cloudflare gives you the Pages URL.
-2. The Credentials section links to your public Credly badge profile: `https://www.credly.com/users/randy-voti/badges/credly`. Confirm that the profile displays the badges you want prospective clients and employers to see.
-3. Check all wording, service offerings, contact details and credentials before launch.
-4. Add a professional headshot only if you wish; the current design intentionally uses a simple RV monogram rather than a stock photograph.
+## Important form behaviour
+This is currently a static website. Enquiry and review forms prepare a message addressed to `randy.voti@owasp.org` using the visitor's default email application. The visitor must review and press Send. The site does not silently collect email addresses, store submissions, or send messages in the background. For dependable automatic notifications and stored reviews, connect a server-side form endpoint or Cloudflare Worker with an email provider and a review database; keep API keys and secrets server-side.
 
-## Contact form behaviour
-The form uses `mailto:` and opens the visitor's configured email app with their message addressed to both supplied email addresses. It does **not** silently send email, store submissions, or use a third-party form processor. If you later want reliable website-hosted form delivery, connect a mail/form service or configure a Cloudflare Pages Function with an email provider.
+A website cannot identify a visitor's email address merely because they visit. For privacy-conscious traffic statistics, enable Cloudflare Web Analytics in the Cloudflare dashboard. Individual visit alerts are not enabled in this static build.
 
-## Publish with GitHub
-1. Create a new GitHub repository, for example `randy-voti-professional-website`.
-2. Extract this ZIP on your computer or phone.
-3. Upload the **contents** of this folder (so `index.html` is at the repository root), not the ZIP file itself.
-4. Commit the files to the repository.
-5. In Cloudflare, open **Workers & Pages → Create → Pages → Connect to Git**.
-6. Select the repository and use:
-   - Framework preset: **None**
-   - Build command: leave blank
-   - Build output directory: `/` (or `.` if the dashboard requires a relative path)
-7. Save and deploy. This is a static site; no Node build or database is required.
+## Deploy with Cloudflare
+1. Download and extract the ZIP.
+2. Upload the contents (not the enclosing folder) to the existing Cloudflare Pages/Workers static assets project used by the current site.
+3. Keep the existing deployed project and URL. Do not create a new project unless you intend to change the website address.
+4. Test the home page, navigation, all four service CTAs, enquiry form, review form, mobile layout and asset loading.
 
-## Publish by direct upload to Cloudflare Pages
-1. Extract the ZIP.
-2. Open **Workers & Pages → Create → Pages → Direct Upload**.
-3. Upload the extracted folder contents (not the ZIP archive, if the dashboard asks for a folder).
-4. Deploy. You can later attach a custom domain in the Pages project settings.
+## Search engine indexing
+The canonical URL, `robots.txt` and `sitemap.xml` are set to:
+`https://randy-voti-professional-website.coreedge.workers.dev/`
 
-## Search visibility checklist
-- Use a descriptive site title and meta description (already included).
-- Replace the placeholder domain in canonical, sitemap and social metadata.
-- Add the final site URL to Google Search Console and request indexing.
-- Keep the site public and accessible to search crawlers.
-- Share the URL from professional profiles and relevant directories.
-- Search engines do not guarantee rankings; visibility builds over time and depends on useful content, links, location/service relevance and site quality.
+After deploying this updated build:
+1. Open Google Search Console and add the exact site URL as a URL-prefix property.
+2. Verify ownership using one of the verification methods Google offers. This step requires access to the site/Cloudflare configuration or another supported verification method.
+3. Open **Sitemaps** and submit `sitemap.xml`.
+4. Use **URL Inspection** for the homepage and choose **Request indexing**.
+5. Monitor the Page Indexing report. Crawling and indexing can take days or weeks and are not guaranteed.
 
-## Privacy and CV
-No CV file, identity document, personal identification number, police clearance document or private credential dashboard link is included in this site. Visitors can request the CV through the contact links.
+Google references:
+- https://support.google.com/webmasters/answer/7451001
+- https://support.google.com/webmasters/answer/9012289
+
+## Before launch
+- Confirm the wording and service list, especially the specific accounting software packages and hardware services you intend to offer.
+- Add only genuine client reviews after checking that the reviewer has agreed to publication.
+- Do not claim vendor accreditation or certifications that you do not hold.
